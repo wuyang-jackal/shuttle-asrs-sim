@@ -1,0 +1,52 @@
+# ── Unity 生成目录 ──────────────────────────────
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# ── 大体积副本 / 临时工作目录 ───────────────────
+_autotest/
+_planbench*/
+_typecheck/
+_改前备份/
+.vs/
+
+# ── IDE / 编译产物 ─────────────────────────────
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ── 运行输出与临时报告（仅根目录）───────────────
+/*.log
+/*.txt
+/*.md
+!/README.md
+/场景-*.unity
+/__u-*.txt
+
+# ── 仅本地保留，不入库 ─────────────────────────
+/Assets/。。。.blend
+/Assets/。。。.blend.meta
+/Docs/
+
+# ── 系统垃圾 ───────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ��Ŀ¼���н�ͼ�������ã�����⣩
+/*.png
